@@ -52,7 +52,7 @@ El formulario público permite crear contactos. Consultar, editar y eliminar req
 
 ## Railway y GitHub
 
-Conectar el repositorio a un servicio web de Railway y añadir MySQL. Configurar en el servicio web `MYSQLHOST`, `MYSQLPORT`, `MYSQLUSER`, `MYSQLPASSWORD` y `MYSQLDATABASE` como referencias a MySQL; además `ADMIN_USER`, `ADMIN_PASSWORD`, `SESSION_SECRET` y `NODE_ENV=production`. Railway proporciona `PORT`. El archivo `railway.json` define construcción, arranque y comprobación de salud.
+Conectar el repositorio a un servicio web de Railway y añadir MySQL. Configurar en el servicio web `MYSQLHOST`, `MYSQLPORT`, `MYSQLUSER`, `MYSQLPASSWORD` y `MYSQLDATABASE` como referencias a MySQL; además `ADMIN_USER`, `ADMIN_PASSWORD`, `SESSION_SECRET` y `NODE_ENV=production`. Railway proporciona `PORT`. En Settings se configura el comando de construcción `npm ci && npm run build`, el arranque `npm start` y la comprobación de salud `/salud`.
 
 No subir `.env`, contraseñas, `node_modules` ni exportaciones con datos personales. Para la presentación utilizar datos ficticios.
 
