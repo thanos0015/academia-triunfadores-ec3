@@ -1,0 +1,9 @@
+body { background: #f5f5f5; }
+#root { min-height: 100vh; display: flex; flex-direction: column; }
+main { flex: 1; }
+.acceso { max-width: 460px; }
+.table td, .table th { overflow-wrap: anywhere; }
+.comentario { min-width: 180px; max-width: 330px; white-space: pre-wrap; }
+.navbar a { text-decoration: none; }
+.navbar a:hover { text-decoration: underline; }
+.card { border-radius: 4px; }
