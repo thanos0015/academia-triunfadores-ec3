@@ -8,6 +8,8 @@ const conexion = mysql.createPool({
     password: process.env.MYSQLPASSWORD || '',
     database: process.env.MYSQLDATABASE || 'academia_crud_js',
     charset: 'utf8mb4',
+    // MySQL 8 dentro de la red privada de Railway; no habilitar para hosts públicos.
+    allowPublicKeyRetrieval: (process.env.MYSQLHOST || '').endsWith('.railway.internal'),
     connectionLimit: 5
 });
 
